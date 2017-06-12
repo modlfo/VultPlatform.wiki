@@ -1,7 +1,7 @@
 This document describes the architecture and functionality of the future platform for audio synthesis and music composition based on Vult.
 
 The platform will consists of:
-- One or more clients
+- One or more clients ([ideas for clients](https://github.com/modlfo/VultPlatform/wiki/Ideas-for-clients))
 - One audio synthesis engine
 
 ![](https://github.com/modlfo/VultPlatform/blob/master/images/overview.png?raw=true)
